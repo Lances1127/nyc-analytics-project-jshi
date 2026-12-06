@@ -63,6 +63,11 @@ LEFT JOIN {{ ref('dim_location') }} AS location
     ON r.borough IS NOT DISTINCT FROM location.borough
     AND r.council_district IS NOT DISTINCT FROM location.council_district
     AND r.zip IS NOT DISTINCT FROM location.zip
+    AND r.incident_address IS NOT DISTINCT FROM location.incident_address
+    AND r.bbl IS NOT DISTINCT FROM location.bbl
+    AND r.community_board IS NOT DISTINCT FROM location.community_board
+    AND r.latitude IS NOT DISTINCT FROM location.latitude
+    AND r.longitude IS NOT DISTINCT FROM location.longitude
 
 LEFT JOIN {{ ref('dim_problem') }} AS problem
     ON r.complaint_type IS NOT DISTINCT FROM problem.problem_name
