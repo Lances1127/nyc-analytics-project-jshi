@@ -1,4 +1,5 @@
 -- One row per distinct HPD 311 reporting channel.
+{{ config(materialized='table') }}
 WITH distinct_channels AS (
     SELECT DISTINCT
         COALESCE(

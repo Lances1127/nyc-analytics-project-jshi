@@ -1,5 +1,5 @@
 --status info for nyc hpd 311 service request
-
+{{ config(materialized='table') }}
 WITH stg_311 AS (
     SELECT * FROM {{ ref('stg_nyc_hpd_311_service_requests') }}
 ),

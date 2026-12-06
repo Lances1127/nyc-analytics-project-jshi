@@ -1,6 +1,6 @@
 -- Location dimension shared by NYC HPD 311 Service Requests
 -- and NYC Housing Litigations
-
+{{ config(materialized='table') }}
 WITH stg_311 AS (
 
     SELECT *

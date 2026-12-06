@@ -3,7 +3,7 @@
 -- Used for created and closed time in fact_311_housing_request
 
 -- Build initial CTE for Jinja syntax to reference staging model
-
+{{ config(materialized='table') }}
 WITH stg_311 AS (
 
     SELECT *
