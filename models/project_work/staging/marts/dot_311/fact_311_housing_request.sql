@@ -1,5 +1,5 @@
 -- Grain: one row per unique HPD 311 service request.
-
+{{ config(materialized='table') }}
 WITH requests AS (
     SELECT
         *,
